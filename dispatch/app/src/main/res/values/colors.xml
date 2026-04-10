@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <!-- Paleta Dispatch — femenina · logística · elegante -->
+    <color name="rose_main">#C97D8E</color>      <!-- Rosa principal -->
+    <color name="rose_dark">#9E4F63</color>      <!-- Rosa oscuro / textos -->
+    <color name="rose_light">#E8B4C0</color>     <!-- Rosa claro / bordes -->
+    <color name="rose_pale">#FCF0F2</color>      <!-- Rosa muy pálido / fondo card -->
+
+    <color name="bg_cream">#FAF6F4</color>       <!-- Crema cálido fondo general -->
+    <color name="white">#FFFFFF</color>
+
+    <color name="text_dark">#2D2020</color>      <!-- Grafito oscuro cálido -->
+    <color name="text_hint">#A89090</color>      <!-- Gris rosado para hints -->
+
+    <!-- Estado -->
+    <color name="success">#7BAF8E</color>
+    <color name="error">#D46B6B</color>
+
+    <!-- Compatibilidad Material -->
+    <color name="colorPrimary">@color/rose_main</color>
+    <color name="colorPrimaryDark">@color/rose_dark</color>
+    <color name="colorAccent">@color/rose_dark</color>
+</resources>

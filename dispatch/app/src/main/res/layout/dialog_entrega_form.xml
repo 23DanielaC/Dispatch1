@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:orientation="vertical"
+              android:background="@color/white"
+              android:padding="24dp">
+
+    <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nueva entrega"
+            android:fontFamily="@font/playfair_display_bold"
+            android:textSize="20sp"
+            android:textColor="@color/text_dark"
+            android:layout_marginBottom="20dp"/>
+
+    <EditText
+            android:id="@+id/etEntregador"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="ID Entregador"
+            android:inputType="number"
+            android:background="@drawable/bg_input_field"
+            android:padding="12dp"
+            android:fontFamily="@font/lato_regular"
+            android:layout_marginBottom="12dp"/>
+
+    <EditText
+            android:id="@+id/etNumeroRecibe"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Número quien recibe"
+            android:background="@drawable/bg_input_field"
+            android:padding="12dp"
+            android:fontFamily="@font/lato_regular"
+            android:layout_marginBottom="12dp"/>
+
+    <EditText
+            android:id="@+id/etMercancia"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Mercancía"
+            android:background="@drawable/bg_input_field"
+            android:padding="12dp"
+            android:fontFamily="@font/lato_regular"
+            android:layout_marginBottom="12dp"/>
+
+    <EditText
+            android:id="@+id/etFecha"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Fecha (YYYY-MM-DD)"
+            android:background="@drawable/bg_input_field"
+            android:padding="12dp"
+            android:fontFamily="@font/lato_regular"
+            android:layout_marginBottom="12dp"/>
+
+    <Spinner
+            android:id="@+id/spinnerRecibido"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="12dp"/>
+
+    <EditText
+            android:id="@+id/etObservaciones"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:hint="Observaciones (opcional)"
+            android:gravity="top"
+            android:background="@drawable/bg_input_field"
+            android:padding="12dp"
+            android:fontFamily="@font/lato_regular"
+            android:layout_marginBottom="20dp"/>
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+        <Button
+                android:id="@+id/btnCancelar"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:text="Cancelar"
+                android:background="@drawable/bg_button_outline_rose"
+                android:textColor="@color/rose_dark"
+                android:fontFamily="@font/lato_bold"/>
+
+        <Button
+                android:id="@+id/btnGuardar"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Guardar"
+                android:background="@drawable/bg_button_rose"
+                android:textColor="@color/white"
+                android:fontFamily="@font/lato_bold"/>
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/bg_cream">
+
+    <!-- Fondo decorativo superior — arco rosa -->
+    <View
+            android:id="@+id/arcTop"
+            android:layout_width="match_parent"
+            android:layout_height="320dp"
+            android:background="@drawable/bg_arc_top"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Logo / ícono de camión -->
+    <ImageView
+            android:id="@+id/ivLogo"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:src="@drawable/ic_dispatch_log"
+            android:tint="@color/white"
+            app:layout_constraintTop_toTopOf="@id/arcTop"
+            app:layout_constraintBottom_toBottomOf="@id/arcTop"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginBottom="72dp" />
+
+    <!-- Nombre de la app -->
+    <TextView
+            android:id="@+id/tvAppName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="dispatch"
+            android:fontFamily="@font/playfair_display_bold"
+            android:textSize="38sp"
+            android:letterSpacing="0.08"
+            android:textColor="@color/white"
+            app:layout_constraintTop_toBottomOf="@id/ivLogo"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp" />
+
+    <TextView
+            android:id="@+id/tvTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="gestión logística"
+            android:fontFamily="@font/lato_light"
+            android:textSize="13sp"
+            android:letterSpacing="0.15"
+            android:textColor="#E8D5D5"
+            app:layout_constraintTop_toBottomOf="@id/tvAppName"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="4dp" />
+
+    <!-- Card del formulario -->
+    <androidx.cardview.widget.CardView
+            android:id="@+id/cardForm"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="24dp"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="16dp"
+            app:cardBackgroundColor="@color/white"
+            app:layout_constraintTop_toBottomOf="@id/arcTop"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="-48dp">
+
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="28dp">
+
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Bienvenida"
+                    android:fontFamily="@font/playfair_display_bold"
+                    android:textSize="26sp"
+                    android:textColor="@color/text_dark" />
+
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Inicia sesión para continuar"
+                    android:fontFamily="@font/lato_regular"
+                    android:textSize="13sp"
+                    android:textColor="@color/text_hint"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="28dp" />
+
+            <!-- Email -->
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Correo electrónico"
+                    android:fontFamily="@font/lato_bold"
+                    android:textSize="12sp"
+                    android:letterSpacing="0.08"
+                    android:textColor="@color/rose_dark"
+                    android:layout_marginBottom="6dp" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    app:boxCornerRadiusTopStart="12dp"
+                    app:boxCornerRadiusTopEnd="12dp"
+                    app:boxCornerRadiusBottomStart="12dp"
+                    app:boxCornerRadiusBottomEnd="12dp"
+                    app:boxStrokeColor="@color/rose_light"
+                    app:boxStrokeWidth="1.5dp"
+                    app:hintTextColor="@color/rose_dark"
+                    android:layout_marginBottom="16dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etEmail"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="textEmailAddress"
+                        android:fontFamily="@font/lato_regular"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_dark"
+                        android:padding="14dp"
+                        android:hint="tu@correo.com" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Contraseña -->
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Contraseña"
+                    android:fontFamily="@font/lato_bold"
+                    android:textSize="12sp"
+                    android:letterSpacing="0.08"
+                    android:textColor="@color/rose_dark"
+                    android:layout_marginBottom="6dp" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    app:boxCornerRadiusTopStart="12dp"
+                    app:boxCornerRadiusTopEnd="12dp"
+                    app:boxCornerRadiusBottomStart="12dp"
+                    app:boxCornerRadiusBottomEnd="12dp"
+                    app:boxStrokeColor="@color/rose_light"
+                    app:boxStrokeWidth="1.5dp"
+                    app:passwordToggleEnabled="true"
+                    android:layout_marginBottom="28dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="textPassword"
+                        android:fontFamily="@font/lato_regular"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_dark"
+                        android:padding="14dp"
+                        android:hint="••••••••" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Botón login -->
+            <Button
+                    android:id="@+id/btnLogin"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="Ingresar"
+                    android:fontFamily="@font/lato_bold"
+                    android:textSize="15sp"
+                    android:letterSpacing="0.06"
+                    android:textColor="@color/white"
+                    android:background="@drawable/bg_button_rose"
+                    android:elevation="4dp" />
+
+            <ProgressBar
+                    android:id="@+id/progressBar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="12dp"
+                    android:visibility="gone"
+                    android:indeterminateTint="@color/rose_main" />
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Decoración inferior -->
+    <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="© 2025 Dispatch · Logística inteligente"
+            android:fontFamily="@font/lato_light"
+            android:textSize="11sp"
+            android:textColor="@color/text_hint"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginBottom="20dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/bg_cream"
+        android:fillViewport="true">
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+        <!-- Header banner -->
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:background="@drawable/bg_header_panel"
+                android:orientation="vertical"
+                android:gravity="bottom"
+                android:padding="24dp">
+
+            <TextView
+                    android:id="@+id/tvSaludo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Hola, usuario👋"
+                    android:fontFamily="@font/playfair_display_bold"
+                    android:textSize="26sp"
+                    android:textColor="@color/white" />
+
+            <TextView
+                    android:id="@+id/tvRol"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Administrador"
+                    android:fontFamily="@font/lato_regular"
+                    android:textSize="13sp"
+                    android:textColor="#E8D0D0"
+                    android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+        <!-- Sección título -->
+        <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Panel de control"
+                android:fontFamily="@font/playfair_display_bold"
+                android:textSize="20sp"
+                android:textColor="@color/text_dark"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="28dp"
+                android:layout_marginBottom="4dp" />
+
+        <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Selecciona una sección para continuar"
+                android:fontFamily="@font/lato_regular"
+                android:textSize="13sp"
+                android:textColor="@color/text_hint"
+                android:layout_marginStart="24dp"
+                android:layout_marginBottom="20dp" />
+
+        <!-- Grid de cards 2x2 -->
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginBottom="12dp">
+
+            <!-- Card Usuarios -->
+            <LinearLayout
+                    android:id="@+id/cardUsuarios"
+                    android:layout_width="0dp"
+                    android:layout_height="150dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_card_rose"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:elevation="6dp">
+
+                <ImageView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:src="@drawable/ic_usuarios"
+                        android:tint="@color/rose_dark" />
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Usuarios"
+                        android:fontFamily="@font/playfair_display_bold"
+                        android:textSize="16sp"
+                        android:textColor="@color/rose_dark"
+                        android:layout_marginTop="10dp" />
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Gestionar equipo"
+                        android:fontFamily="@font/lato_regular"
+                        android:textSize="11sp"
+                        android:textColor="@color/text_hint"
+                        android:layout_marginTop="4dp" />
+            </LinearLayout>
+
+            <!-- Card Entregas -->
+            <LinearLayout
+                    android:id="@+id/cardEntregas"
+                    android:layout_width="0dp"
+                    android:layout_height="150dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/bg_card_white"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:elevation="6dp">
+
+                <ImageView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:src="@drawable/ic_entregas"
+                        android:tint="@color/rose_main" />
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Entregas"
+                        android:fontFamily="@font/playfair_display_bold"
+                        android:textSize="16sp"
+                        android:textColor="@color/text_dark"
+                        android:layout_marginTop="10dp" />
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ver despachos"
+                        android:fontFamily="@font/lato_regular"
+                        android:textSize="11sp"
+                        android:textColor="@color/text_hint"
+                        android:layout_marginTop="4dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginBottom="12dp">
+
+            <!-- Card Devoluciones -->
+            <LinearLayout
+                    android:id="@+id/cardDevoluciones"
+                    android:layout_width="0dp"
+                    android:layout_height="150dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_card_white"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:elevation="6dp">
+
+                <ImageView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:src="@drawable/ic_devoluciones"
+                        android:tint="@color/rose_main" />
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Devoluciones"
+                        android:fontFamily="@font/playfair_display_bold"
+                        android:textSize="16sp"
+                        android:textColor="@color/text_dark"
+                        android:layout_marginTop="10dp" />
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Registrar retornos"
+                        android:fontFamily="@font/lato_regular"
+                        android:textSize="11sp"
+                        android:textColor="@color/text_hint"
+                        android:layout_marginTop="4dp" />
+            </LinearLayout>
+
+            <!-- Card Mi perfil -->
+            <LinearLayout
+                    android:id="@+id/cardPerfil"
+                    android:layout_width="0dp"
+                    android:layout_height="150dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/bg_card_white"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:elevation="6dp">
+
+                <ImageView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:src="@drawable/ic_perfil"
+                        android:tint="@color/rose_main" />
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Mi perfil"
+                        android:fontFamily="@font/playfair_display_bold"
+                        android:textSize="16sp"
+                        android:textColor="@color/text_dark"
+                        android:layout_marginTop="10dp" />
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ver mis datos"
+                        android:fontFamily="@font/lato_regular"
+                        android:textSize="11sp"
+                        android:textColor="@color/text_hint"
+                        android:layout_marginTop="4dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Botón cerrar sesión -->
+        <LinearLayout
+                android:id="@+id/btnCerrarSesion"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="32dp"
+                android:background="@drawable/bg_button_outline_rose"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:elevation="2dp">
+
+            <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/ic_logout"
+                    android:tint="@color/rose_dark"
+                    android:layout_marginEnd="10dp" />
+
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Cerrar sesión"
+                    android:fontFamily="@font/lato_bold"
+                    android:textSize="14sp"
+                    android:textColor="@color/rose_dark" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
